@@ -4,7 +4,7 @@ This is a pytorch implementation of [Hindsight Experience Replay](https://arxiv.
 ## Acknowledgement:
 - [Openai Baselines](https://github.com/openai/baselines)
 
-## Существеное различие - наличие патча в `train.py`
+## Существеное различие - наличие патча
 
 Для запуска проекта на современной системе был применен патч, исправляющий критическую несовместимость старых версий библиотек.
 
